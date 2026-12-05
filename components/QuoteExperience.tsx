@@ -31,10 +31,33 @@ const formatToday = () =>
 
 export default function QuoteExperience({ initial }: { initial: Quote }) {
   const [quote, setQuote] = useState(initial);
-  const [state, setState] = useState<SwapState>("in");
+  const [state, setState] = useState<SwapState>("waiting");
   const today = useSyncExternalStore(subscribeNever, formatToday, () => "");
-  const busy = useRef(false);
+  const busy = useRef(true);
   const seen = useRef<string[]>([initial.id]);
+
+  useEffect(() => {
+    let active = true;
+
+    async function loadInitialQuote() {
+      const nextQuote = await loadQuote(seen.current);
+      if (!active) return;
+
+      seen.current = [...seen.current, nextQuote.id].slice(-20);
+      setQuote(nextQuote);
+      setState("entering");
+      await frame();
+      if (!active) return;
+
+      setState("in");
+      busy.current = false;
+    }
+
+    void loadInitialQuote();
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const next = useCallback(async () => {
     if (busy.current) return;
