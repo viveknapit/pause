@@ -87,7 +87,7 @@ body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; text-
 }
 .quote-highlight::after {
   content: ""; position: absolute; z-index: -1;
-  right: -.035em; bottom: .04em; left: -.035em; height: .16em;
+  right: -.035em; bottom: -.16em; left: -.035em; height: .16em;
   border-radius: 9999px; background: var(--amber);
   box-shadow: 0 .08em .18em color-mix(in srgb, var(--amber) 32%, transparent);
 }
