@@ -1,36 +1,140 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# pause. — Take a moment. Find a thought.
 
-First, run the development server:
+A quiet corner of the internet for thoughtful words, fresh perspectives, and moments of reflection.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+**Pause** is a minimalist quote website designed to help you slow down, take a breath, and discover a thought worth carrying with you.
+
+## ✨ Features
+
+- **A fresh thought every visit** — Discover a different quote when you open or refresh the website.
+- **Another thought** — Get a new quote whenever you feel like exploring.
+- **Thoughtful design** — A calm, minimalist interface with warm colors, subtle gradients, and elegant typography.
+- **Mood-inspired themes** — Visual themes inspired by peacefulness, ambition, happiness, wisdom, reflection, and courage.
+- **Smooth interactions** — Subtle transitions and animations for a natural experience.
+- **Responsive experience** — Designed for desktops, tablets, and mobile devices.
+- **Fallback quotes** — A local collection keeps the experience available when the quote API is unavailable.
+- **No distractions** — No accounts, unnecessary features, or clutter.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| [Next.js](https://nextjs.org/) | React framework |
+| [React](https://react.dev/) | UI development |
+| [TypeScript](https://www.typescriptlang.org/) | Type safety |
+| [Tailwind CSS](https://tailwindcss.com/) | Styling |
+| [Lucide React](https://lucide.dev/) | Icons |
+| [ZenQuotes](https://zenquotes.io/) | Quote API |
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- [Node.js](https://nodejs.org/) (20.9 or later)
+- npm (included with Node.js)
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd pause
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Run the production server |
+| `npm run lint` | Run ESLint |
+
+## 🌿 Design Philosophy
+
+Pause is built around a simple idea: **not every moment needs to be filled with noise.**
+
+The visual identity uses a warm, nature-inspired palette to create a calm reading experience.
+
+| Color | Hex | Role |
+|---|---|---|
+| Olive Green | `#71951E` | Primary accent |
+| Warm Amber | `#FF9808` | Secondary accent |
+| Warm Ivory | `#F5F1E8` | Background |
+| Soft Sage | `#DCE5C8` | Ambient tones |
+| Warm Sand | `#E9D6B8` | Supporting tones |
+| Forest Ink | `#383C2D` | Primary text |
+
+## 📁 Project Structure
+
+The project follows the Next.js App Router structure.
+
+```text
+pause/
+├── app/                  # Application routes and layouts
+├── components/           # Reusable UI components
+├── public/               # Static assets
+├── package.json          # Dependencies and scripts
+├── tsconfig.json         # TypeScript configuration
+└── README.md             # Project documentation
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🔌 Quote Source
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Pause uses [ZenQuotes](https://zenquotes.io/) to retrieve quotes.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A local collection of quotes acts as a fallback when the external service is unavailable, helping maintain a usable experience.
 
-## Learn More
+## 🤝 Contributing
 
-To learn more about Next.js, take a look at the following resources:
+Contributions, ideas, and suggestions are welcome.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Fork the repository.
+2. Create a feature branch:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+   ```bash
+   git checkout -b feature/your-feature
+   ```
 
-## Deploy on Vercel
+3. Commit your changes:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   ```bash
+   git commit -m "Add: your feature"
+   ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+4. Push your branch and open a pull request.
+
+## 📄 License
+
+This project is currently a personal project. A license will be added once the distribution terms are decided.
+
+---
+
+<p align="center">
+  <strong>pause.</strong><br/>
+  <em>Take a moment. Find a thought.</em>
+</p>
